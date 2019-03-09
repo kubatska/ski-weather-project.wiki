@@ -1,9 +1,0 @@
-    import json
-    import urllib.request
-    URL = "api/resortforecast/{resort_id}?app_id={APP_ID}&app_key={APP_KEY}"
-    data = urllib.request.urlopen(URL).read().decode()
-    file = json.loads(data)
-    print(file)
-
-
-
