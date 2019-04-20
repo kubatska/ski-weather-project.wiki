@@ -38,3 +38,13 @@ SkiWeather спроектовано так, що за потреби можна 
 
 
 ===Діаграма класів для реалізації необхідної структури даних===
+![DiagramArray](https://user-images.githubusercontent.com/47230894/56461337-adf31780-63b9-11e9-87d6-b15f4220d747.png)
+
+
+
+===Діаграма класів для реалізації абстрактного типу даних===
+![DiagramSkiWeather](https://user-images.githubusercontent.com/47230894/56461335-a895cd00-63b9-11e9-9b9d-cfe404b7f296.png)
+
+
+
+=== ===
