@@ -43,8 +43,7 @@ SkiWeather спроектовано так, що за потреби можна 
 
 
 ===Діаграма класів для реалізації абстрактного типу даних===
-![DiagramSkiWeather](https://user-images.githubusercontent.com/47230894/56461335-a895cd00-63b9-11e9-9b9d-cfe404b7f296.png)
-
+![SkiWeather](https://user-images.githubusercontent.com/47230894/57574112-b16b4300-743b-11e9-8e6a-8d7950074484.png)
 
 
 === ===
