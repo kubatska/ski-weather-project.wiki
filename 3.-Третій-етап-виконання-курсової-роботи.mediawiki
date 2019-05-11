@@ -13,9 +13,11 @@ SkiWeather обробляє ці дані і повертає певні пог�
 *  self.hourly() повертає погодинну інформацію про погодні прогнози;
 *  self.date() повертає дати;
 *  self.bottom_min(), self.bottom_max(), self.mid_min(), self.mid_max(), self.top_min(), self.top_max() повертають найнижчі та найвищі очікувані температури (у С*) на певних висотах.
+*  self.chanceoffog(), self.chanceofthunder(), self.chanceofwindy(), self.snowfall_cm(), self.visibility(), self.chanceofrain() повертають дані протягом певних часових проміжків (6 год);
+* self.whether() визначає чи погода оптимальна для лещетарства;
 *  str(self) повертає рядок, який характеризує клас.
 
-Варто зауважити, що погодний прогноз може бути даний не лише на один день, але й на певну кількість (до 14). Тому для зручності зберігання та обробляння даних методи методи self.totalSnowfall_cm(), self.chanceofsnow(), self.hourly(), self.hourly(), self.bottom_min(), self.bottom_max(), self.mid_min(), self.mid_max(), self.top_min(), self.top_max() повертають інформацію у вбудованому типі даних list. 
+Варто зауважити, що погодний прогноз може бути даний не лише на один день, але й на певну кількість (до 14). Тому для зручності зберігання та обробляння даних методи методи self.totalSnowfall_cm(), self.chanceofsnow(), self.hourly(), self.hourly(), self.bottom_min(), self.bottom_max(), self.mid_min(), self.mid_max(), self.top_min(), self.top_max(), self.whether(), self.chanceoffog(), self.chanceofthunder(), self.chanceofwindy(), self.snowfall_cm(), self.visibility(), self.chanceofrain() повертають інформацію у вбудованому типі даних list. 
 
 Наприклад: 
 dates = ['2019-04-20', '2019-04-21', '2019-04-22', '2019-04-23', '2019-04-24', '2019-04-25', '2019-04-26']
