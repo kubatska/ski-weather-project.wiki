@@ -21,11 +21,14 @@
 === Приклад роботи програми===
   
  Please, enter a country, where you want to ski: Ukraine  
- Please, input a data in format yyyy-MM-dd: 09.05.2019  
+ Please, input a data in format yyyy-MM-dd: 09-03-2019  
   
-  In Ukraine's ski resorts during 09.05.2019 the next weather is predicted: 
-        In Podobovets and Pilipets: the weather will not be suitable for skiing during all day
-        In Plai: the weather will not be suitable for skiing during all day
+  In Ukraine's ski resorts during 09.03.2019 the next weather is predicted: 
+        In Podobovets and Pilipets: the weather will not be suitable for skiing during all day.
+        In Plai:
+             in the morning the weather will be suitable for skiing;
+             in the afternoon the weather will be suitable for skiing;
+             in the evening the weather will not be suitable for skiing.
         ...
                                       Have a good rest!!!
 === ===
